@@ -1,7 +1,7 @@
 // swift-tools-version:5.9
 import PackageDescription
 
-let bnbPackageVersion: Version = "1.18.7"
+let bnbPackageVersion: Version = "1.19.0"
 
 let package = Package(
     name: "BanubaSdk",
@@ -101,8 +101,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "BanubaSdk",
-            url: "https://d2cm7wtcqqw29.cloudfront.net/1.18.7/BanubaSdk.zip",
-            checksum: "8beef1e62deeb84fd187ee1b7e9c26b4fc22ba4f3635824dc34ff4a38cb834b0"
+            url: "https://d2cm7wtcqqw29.cloudfront.net/1.19.0/BanubaSdk.zip",
+            checksum: "c9aeffb03520d5fa660ad983bbe294def0e8b621becbcec2d8fa429aba973431"
         ),
         .target(
             name: "BanubaSdk_BNBSdkCore",
